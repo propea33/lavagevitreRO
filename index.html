@@ -1,316 +1,374 @@
 <!DOCTYPE html>
-
-<html class="dark" lang="fr"><head>
+<html class="dark" lang="fr">
+<head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>R.O Lavage de Vitres - Service Professionnel</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "primary-fixed": "#dae1ff",
-                    "on-error": "#690005",
-                    "on-surface": "#dce5d9",
-                    "tertiary": "#9ecfd1",
-                    "on-secondary": "#003736",
-                    "surface": "#0d150f",
-                    "surface-container-high": "#242c24",
-                    "secondary-container": "#359f9e",
-                    "on-tertiary": "#003739",
-                    "surface-variant": "#2f372f",
-                    "on-primary-fixed-variant": "#284386",
-                    "tertiary-container": "#033e40",
-                    "surface-tint": "#b3c5ff",
-                    "on-surface-variant": "#c4c6d2",
-                    "secondary": "#73d6d4",
-                    "on-background": "#dce5d9",
-                    "on-error-container": "#ffdad6",
-                    "on-secondary-fixed": "#00201f",
-                    "secondary-fixed-dim": "#73d6d4",
-                    "surface-container-highest": "#2f372f",
-                    "outline": "#8e909c",
-                    "primary-container": "#153375",
-                    "on-primary-fixed": "#001849",
-                    "inverse-primary": "#425c9f",
-                    "primary": "#b3c5ff",
-                    "tertiary-fixed": "#b9ecee",
-                    "outline-variant": "#444650",
-                    "surface-container-low": "#161d16",
-                    "surface-bright": "#333b33",
-                    "on-primary": "#0b2c6e",
-                    "secondary-fixed": "#90f3f1",
-                    "surface-dim": "#0d150f",
-                    "error": "#ffb4ab",
-                    "on-secondary-fixed-variant": "#00504f",
-                    "background": "#0d150f",
-                    "inverse-on-surface": "#2a322b",
-                    "on-tertiary-fixed": "#002021",
-                    "surface-container": "#1a221a",
-                    "tertiary-fixed-dim": "#9ecfd1",
-                    "on-secondary-container": "#002f2f",
-                    "on-tertiary-fixed-variant": "#1a4e50",
-                    "inverse-surface": "#dce5d9",
-                    "primary-fixed-dim": "#b3c5ff",
-                    "on-primary-container": "#859ee7",
-                    "on-tertiary-container": "#78a9ab",
-                    "surface-container-lowest": "#08100a",
-                    "error-container": "#93000a"
-            },
-            "borderRadius": {
-                    "DEFAULT": "0.125rem",
-                    "lg": "0.25rem",
-                    "xl": "0.5rem",
-                    "full": "0.75rem"
-            },
-            "spacing": {
-                    "margin-mobile": "20px",
-                    "stack-lg": "32px",
-                    "stack-xl": "64px",
-                    "stack-xs": "4px",
-                    "stack-md": "16px",
-                    "gutter": "24px",
-                    "stack-sm": "8px",
-                    "margin-desktop": "80px"
-            },
-            "fontFamily": {
-                    "title-md": ["Plus Jakarta Sans"],
-                    "body-md": ["Work Sans"],
-                    "headline-lg-mobile": ["Plus Jakarta Sans"],
-                    "headline-lg": ["Plus Jakarta Sans"],
-                    "body-lg": ["Work Sans"],
-                    "headline-xl": ["Plus Jakarta Sans"],
-                    "label-md": ["Work Sans"]
-            },
-            "fontSize": {
-                    "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
-                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
-                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
-                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
-                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
-                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
-            }
-          },
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary-fixed": "#dae1ff",
+          "on-error": "#690005",
+          "on-surface": "#dce5d9",
+          "tertiary": "#9ecfd1",
+          "on-secondary": "#003736",
+          "surface": "#0d150f",
+          "surface-container-high": "#242c24",
+          "secondary-container": "#359f9e",
+          "on-tertiary": "#003739",
+          "surface-variant": "#2f372f",
+          "on-primary-fixed-variant": "#284386",
+          "tertiary-container": "#033e40",
+          "surface-tint": "#b3c5ff",
+          "on-surface-variant": "#c4c6d2",
+          "secondary": "#73d6d4",
+          "on-background": "#dce5d9",
+          "on-error-container": "#ffdad6",
+          "on-secondary-fixed": "#00201f",
+          "secondary-fixed-dim": "#73d6d4",
+          "surface-container-highest": "#2f372f",
+          "outline": "#8e909c",
+          "primary-container": "#153375",
+          "on-primary-fixed": "#001849",
+          "inverse-primary": "#425c9f",
+          "primary": "#b3c5ff",
+          "tertiary-fixed": "#b9ecee",
+          "outline-variant": "#444650",
+          "surface-container-low": "#161d16",
+          "surface-bright": "#333b33",
+          "on-primary": "#0b2c6e",
+          "secondary-fixed": "#90f3f1",
+          "surface-dim": "#0d150f",
+          "error": "#ffb4ab",
+          "on-secondary-fixed-variant": "#00504f",
+          "background": "#0d150f",
+          "inverse-on-surface": "#2a322b",
+          "on-tertiary-fixed": "#002021",
+          "surface-container": "#1a221a",
+          "tertiary-fixed-dim": "#9ecfd1",
+          "on-secondary-container": "#002f2f",
+          "on-tertiary-fixed-variant": "#1a4e50",
+          "inverse-surface": "#dce5d9",
+          "primary-fixed-dim": "#b3c5ff",
+          "on-primary-container": "#859ee7",
+          "on-tertiary-container": "#78a9ab",
+          "surface-container-lowest": "#08100a",
+          "error-container": "#93000a"
         },
-      }
-    </script>
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "margin-mobile": "20px",
+          "stack-lg": "32px",
+          "stack-xl": "64px",
+          "stack-xs": "4px",
+          "stack-md": "16px",
+          "gutter": "24px",
+          "stack-sm": "8px",
+          "margin-desktop": "80px"
+        },
+        "fontFamily": {
+          "title-md": ["Plus Jakarta Sans"],
+          "body-md": ["Work Sans"],
+          "headline-lg-mobile": ["Plus Jakarta Sans"],
+          "headline-lg": ["Plus Jakarta Sans"],
+          "body-lg": ["Work Sans"],
+          "headline-xl": ["Plus Jakarta Sans"],
+          "label-md": ["Work Sans"]
+        },
+        "fontSize": {
+          "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+          "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+          "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+          "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+          "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+          "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+        }
+      },
+    },
+  }
+</script>
 <style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        .glow-effect {
-            box-shadow: 0 0 15px rgba(115, 214, 212, 0.2);
-        }
-        .glass-card {
-            background: rgba(36, 44, 36, 0.4);
-            backdrop-filter: blur(8px);
-            border: 1px solid rgba(115, 214, 212, 0.1);
-        }
-    </style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .glow-effect {
+    box-shadow: 0 0 15px rgba(115, 214, 212, 0.2);
+  }
+  .glass-card {
+    background: rgba(36, 44, 36, 0.4);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(115, 214, 212, 0.1);
+  }
+  /* Mobile menu slide animation */
+  #mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+  }
+  #mobile-menu.open {
+    max-height: 300px;
+    opacity: 1;
+  }
+  /* Hamburger icon animation */
+  #hamburger-icon { transition: transform 0.2s ease; }
+  #hamburger-icon.open { transform: rotate(90deg); }
+
+  /* Responsive headline on mobile */
+  @media (max-width: 640px) {
+    .hero-headline { font-size: 32px !important; line-height: 40px !important; }
+  }
+</style>
 </head>
 <body class="bg-background text-on-surface font-body-md selection:bg-secondary selection:text-on-secondary">
+
 <!-- TopNavBar -->
 <header class="docked full-width top-0 sticky z-50 border-b border-secondary/20 bg-surface/90 backdrop-blur-md">
-<nav class="flex justify-between items-center px-margin-desktop py-4 max-w-7xl mx-auto">
-<div class="font-headline-lg text-headline-lg font-black text-secondary tracking-tight">
-                R.O Lavage de Vitres
-            </div>
-<div class="hidden md:flex items-center gap-stack-lg">
-<a class="font-title-md text-title-md text-secondary font-bold border-b-2 border-secondary pb-1" href="#">Accueil</a>
-<a class="font-title-md text-title-md text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#services">Services</a>
-<a class="font-title-md text-title-md text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#contact">Contact</a>
-</div>
-<button class="bg-secondary text-on-secondary font-bold px-6 py-2 rounded-lg scale-95 active:scale-90 transition-transform hover:bg-secondary/90 shadow-lg glow-effect">
-                Soumission GRATUITE
-            </button>
-</nav>
+  <nav class="max-w-7xl mx-auto">
+    <!-- Main nav row -->
+    <div class="flex justify-between items-center px-4 sm:px-8 md:px-margin-desktop py-3 md:py-4">
+      <!-- Logo — smaller on mobile -->
+      <div class="font-headline-lg text-on-surface font-black text-secondary tracking-tight text-lg sm:text-2xl md:text-headline-lg leading-tight">
+        R.O Lavage de Vitres
+      </div>
+
+      <!-- Desktop links -->
+      <div class="hidden md:flex items-center gap-stack-lg">
+        <a class="font-title-md text-title-md text-secondary font-bold border-b-2 border-secondary pb-1" href="#">Accueil</a>
+        <a class="font-title-md text-title-md text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#services">Services</a>
+        <a class="font-title-md text-title-md text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#contact">Contact</a>
+      </div>
+
+      <!-- Desktop CTA -->
+      <button class="hidden md:block bg-secondary text-on-secondary font-bold px-6 py-2 rounded-lg scale-95 active:scale-90 transition-transform hover:bg-secondary/90 shadow-lg glow-effect">
+        Soumission GRATUITE
+      </button>
+
+      <!-- Mobile: phone + hamburger -->
+      <div class="flex md:hidden items-center gap-3">
+        <a href="tel:4385194811" class="flex items-center gap-1 text-secondary text-sm font-semibold">
+          <span class="material-symbols-outlined text-base" style="font-size:18px">call</span>
+          <span class="hidden xs:inline">438-519-4811</span>
+        </a>
+        <button id="hamburger-btn" aria-label="Ouvrir le menu" class="p-2 rounded-lg text-secondary hover:bg-secondary/10 transition-colors">
+          <span id="hamburger-icon" class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <div id="mobile-menu" class="md:hidden px-4 pb-0 border-t border-secondary/10">
+      <div class="py-3 flex flex-col gap-1">
+        <a href="#" class="px-3 py-2.5 rounded-lg text-secondary font-semibold bg-secondary/10 text-base" id="nav-home">Accueil</a>
+        <a href="#services" class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-secondary/10 transition-colors text-base" id="nav-services">Services</a>
+        <a href="#contact" class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-secondary/10 transition-colors text-base" id="nav-contact">Contact</a>
+        <div class="pt-2 pb-1">
+          <button class="w-full bg-secondary text-on-secondary font-bold py-3 px-6 rounded-lg hover:bg-secondary/90 transition-colors shadow-lg glow-effect text-base">
+            Soumission GRATUITE
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
 </header>
+
 <main>
-<!-- Hero Section -->
-<section class="relative min-h-[870px] flex items-center justify-center px-margin-mobile md:px-margin-desktop overflow-hidden">
-<div class="absolute inset-0 z-0">
-<img class="w-full h-full object-cover opacity-30" data-alt="A professional window cleaner using a squeegee on a large architectural glass window. The lighting is bright and crisp, highlighting the clarity of the clean surface. The overall aesthetic is modern and professional, with a deep navy and turquoise color palette reflected in the shadows and highlights. High-contrast, crystal-clear atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJoiygw0ZKrpFEXPPh8D-kbDOo8zyxa7JdJDNuCeJtqfnezA8QYVHvl2BksaDzIHEQE-FXTku4apWss61gnre3xBWkkjiqgKh7SRweWncV05uSQ7olc3GDtYSfhZQILNoWinBsjHQnlN44yf8W02x7VFBEksgY72WYwcUmLF83B9khMlwFsW52hnjaI9kwEfQ0_sQvSL4zFQJBt1mw4zmBK0sPxIBQ1JZri6U7AY_ctAKzfn1XAQk-SQUNFYXSYHhBhpO-NZuC63U"/>
-<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
-<div class="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-transparent"></div>
-</div>
-<div class="relative z-10 max-w-4xl text-center md:text-left w-full">
-<span class="inline-block px-4 py-1 rounded-full bg-secondary/10 border border-secondary/30 text-secondary font-label-md text-label-md mb-stack-md animate-pulse">
-                    SERVICE FIABLE &amp; PROFESSIONNEL
-                </span>
-<h1 class="font-headline-xl text-headline-xl text-on-surface mb-stack-md leading-tight">
-                    R.O Lavage de Vitres <br class="hidden md:block"/>
-<span class="text-secondary">&amp; Entretien.</span>
-</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-[650px] mb-stack-lg">
-                    Offrez à votre propriété l'éclat qu'elle mérite. Un service méticuleux pour des vitres d'une transparence absolue, au résidentiel comme au commercial.
-                </p>
-<div class="flex flex-col md:flex-row gap-stack-md">
-<button class="bg-secondary text-on-secondary font-title-md text-title-md py-4 px-10 rounded-xl hover:scale-105 active:scale-95 transition-all glow-effect">
-                        Soumission GRATUITE
-                    </button>
-<a class="border border-secondary/30 bg-surface/50 text-on-surface font-title-md text-title-md py-4 px-10 rounded-xl hover:bg-secondary/10 transition-all flex items-center justify-center gap-2" href="tel:4385194811">
-<span class="material-symbols-outlined">call</span>
-                        438-519-4811
-                    </a>
-</div>
-</div>
-</section>
-<!-- Features Bento -->
-<section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-<div class="glass-card p-stack-lg rounded-xl flex flex-col gap-stack-md">
-<div class="w-12 h-12 bg-secondary/20 rounded-lg flex items-center justify-center text-secondary">
-<span class="material-symbols-outlined text-3xl">verified</span>
-</div>
-<h3 class="font-title-md text-title-md text-secondary">Service Fiable</h3>
-<p class="text-on-surface-variant">La ponctualité et le respect de vos espaces sont au cœur de notre engagement quotidien.</p>
-</div>
-<div class="glass-card p-stack-lg rounded-xl flex flex-col gap-stack-md border-secondary/40 relative">
-<div class="absolute -top-3 -right-3 bg-secondary text-on-secondary px-3 py-1 text-xs font-bold rounded">OFFRE</div>
-<div class="w-12 h-12 bg-secondary/20 rounded-lg flex items-center justify-center text-secondary">
-<span class="material-symbols-outlined text-3xl">request_quote</span>
-</div>
-<h3 class="font-title-md text-title-md text-secondary">Estimation Gratuite</h3>
-<p class="text-on-surface-variant">Recevez un devis précis et sans frais pour vos travaux d'entretien intérieur et extérieur.</p>
-</div>
-<div class="glass-card p-stack-lg rounded-xl flex flex-col gap-stack-md">
-<div class="w-12 h-12 bg-secondary/20 rounded-lg flex items-center justify-center text-secondary">
-<span class="material-symbols-outlined text-3xl">workspace_premium</span>
-</div>
-<h3 class="font-title-md text-title-md text-secondary">Professionnel</h3>
-<p class="text-on-surface-variant">Une expertise reconnue et des techniques de pointe pour un résultat durable sans traces.</p>
-</div>
-</div>
-</section>
-<!-- Services Section -->
-<section class="py-stack-xl bg-surface-container-low" id="services">
-<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
-<div class="flex flex-col items-center mb-stack-xl text-center">
-<h2 class="font-headline-lg text-headline-lg mb-stack-sm">Nos Services Spécialisés</h2>
-<div class="h-1 w-24 bg-secondary"></div>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-xl">
-<!-- Résidentiel -->
-<div class="group relative overflow-hidden rounded-full-xl border border-secondary/20 bg-surface-container-high transition-all hover:border-secondary/50">
-<div class="h-64 overflow-hidden">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern high-end residential architecture with floor-to-ceiling glass windows perfectly cleaned. The house is reflected in a nearby swimming pool at dusk. The mood is serene, luxurious, and pristine, utilizing deep navy sky and turquoise pool lights. Professional architectural photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ8LgAa1w_Ybyv0yTQ8N4bpVYhD1Msl_vc1pRLJtlLbq2zpQUVyZvr7TyYHYYUy-xINhn0KJ3p0PFGGbonAlUnjyCXNqpyuqc2yKjYN-HSvTOJ1AnGma5oIY4_EQlgERfPO7x1y5_bCfyM9Z4dMcyIoyug9zqMy-BDhaxo96WCyV87qyrWFPcBRNu0racVGkwerl5hYZTSui6yvhJ3SIYIXLPVfS16wap4aBzI8mjkveXyrCNffJcMYLrB8UgoD80crpawGerrpVA"/>
-</div>
-<div class="p-stack-lg">
-<div class="flex justify-between items-start mb-stack-md">
-<h3 class="font-headline-lg text-headline-lg text-secondary">Résidentiel</h3>
-<span class="material-symbols-outlined text-secondary text-4xl">home</span>
-</div>
-<ul class="space-y-stack-sm text-on-surface-variant">
-<li class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary scale-75">check_circle</span>
-                                    Lavage de vitres (intérieur &amp; extérieur)
-                                </li>
-<li class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary scale-75">check_circle</span>
-                                    Nettoyage de moustiquaires et cadres
-                                </li>
-<li class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary scale-75">check_circle</span>
-                                    Entretien de balustrades en verre
-                                </li>
-</ul>
-</div>
-</div>
-<!-- Commercial -->
-<div class="group relative overflow-hidden rounded-full-xl border border-secondary/20 bg-surface-container-high transition-all hover:border-secondary/50">
-<div class="h-64 overflow-hidden">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up of a sleek office skyscraper façade with shimmering clean glass windows reflecting the blue sky. The lighting creates geometric patterns on the glass surface. The look is corporate, massive, and impeccably maintained, with a palette of steel blue and vibrant turquoise glass reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmRUfM9QQC3oBXle0vSZd6kFYLxyGSTnlFhjK3tLM40D1ApyRc5I2Floz5LOhJ7SHniq9Z3Mv0lwDz7EX6jOWBMroVabAVSWTpeBYMvi91JoMZ3D7cDsTOtlnN_ynMnAX77XJ48_j5P67NIl5inTx0UmRQDAvCjpApGDcxLEL7EZ1t9qixYRgPV3d3ffPlJS6wlbe2RoqcvAOGTNC47KVjJ92YHa558H3l0dm7aobG7ovmI3_LmkKBobELHlZEWIg17TJ0Yo9DXX4"/>
-</div>
-<div class="p-stack-lg">
-<div class="flex justify-between items-start mb-stack-md">
-<h3 class="font-headline-lg text-headline-lg text-secondary">Commercial</h3>
-<span class="material-symbols-outlined text-secondary text-4xl">business</span>
-</div>
-<ul class="space-y-stack-sm text-on-surface-variant">
-<li class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary scale-75">check_circle</span>
-                                    Vitrines de commerces et restaurants
-                                </li>
-<li class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary scale-75">check_circle</span>
-                                    Bureaux et immeubles corporatifs
-                                </li>
-<li class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary scale-75">check_circle</span>
-                                    Contrats d'entretien régulier
-                                </li>
-</ul>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- CTA / Contact -->
-<section class="py-stack-xl px-margin-mobile md:px-margin-desktop" id="contact">
-<div class="max-w-4xl mx-auto glass-card rounded-full p-stack-xl text-center border-2 border-secondary/20 glow-effect">
-<h2 class="font-headline-lg text-headline-lg text-on-surface mb-stack-md">Prêt pour une transparence totale?</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg">
-                    Contactez-nous aujourd'hui pour obtenir votre soumission gratuite et découvrez pourquoi nous sommes le choix numéro 1 pour l'entretien de vos vitres.
-                </p>
-<div class="flex flex-col md:flex-row items-center justify-center gap-stack-lg">
-<div class="flex flex-col items-center md:items-start">
-<span class="text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Téléphone</span>
-<a class="font-headline-lg text-headline-lg text-secondary hover:underline transition-all" href="tel:4385194811">438-519-4811</a>
-</div>
-<div class="hidden md:block w-px h-16 bg-secondary/20"></div>
-<div class="flex flex-col items-center md:items-start">
-<span class="text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Courriel</span>
-<a class="font-title-md text-title-md text-secondary hover:underline transition-all" href="mailto:Rolavagevitres@hotmail.com">Rolavagevitres@hotmail.com</a>
-</div>
-</div>
-</div>
-</section>
+  <!-- Hero Section -->
+  <section class="relative min-h-[600px] md:min-h-[870px] flex items-center justify-center px-margin-mobile md:px-margin-desktop overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img class="w-full h-full object-cover opacity-30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJoiygw0ZKrpFEXPPh8D-kbDOo8zyxa7JdJDNuCeJtqfnezA8QYVHvl2BksaDzIHEQE-FXTku4apWss61gnre3xBWkkjiqgKh7SRweWncV05uSQ7olc3GDtYSfhZQILNoWinBsjHQnlN44yf8W02x7VFBEksgY72WYwcUmLF83B9khMlwFsW52hnjaI9kwEfQ0_sQvSL4zFQJBt1mw4zmBK0sPxIBQ1JZri6U7AY_ctAKzfn1XAQk-SQUNFYXSYHhBhpO-NZuC63U" alt="Laveur de vitres professionnel"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-transparent"></div>
+    </div>
+    <div class="relative z-10 max-w-4xl text-center md:text-left w-full pt-8 md:pt-0">
+      <span class="inline-block px-4 py-1 rounded-full bg-secondary/10 border border-secondary/30 text-secondary font-label-md text-label-md mb-stack-md animate-pulse">
+        SERVICE FIABLE &amp; PROFESSIONNEL
+      </span>
+      <h1 class="font-headline-xl hero-headline text-headline-xl text-on-surface mb-stack-md leading-tight">
+        R.O Lavage de Vitres <br class="hidden md:block"/>
+        <span class="text-secondary">&amp; Entretien.</span>
+      </h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-[650px] mb-stack-lg mx-auto md:mx-0">
+        Offrez à votre propriété l'éclat qu'elle mérite. Un service méticuleux pour des vitres d'une transparence absolue, au résidentiel comme au commercial.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-stack-md justify-center md:justify-start">
+        <button class="bg-secondary text-on-secondary font-title-md text-title-md py-4 px-10 rounded-xl hover:scale-105 active:scale-95 transition-all glow-effect">
+          Soumission GRATUITE
+        </button>
+        <a class="border border-secondary/30 bg-surface/50 text-on-surface font-title-md text-title-md py-4 px-10 rounded-xl hover:bg-secondary/10 transition-all flex items-center justify-center gap-2" href="tel:4385194811">
+          <span class="material-symbols-outlined">call</span>
+          438-519-4811
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Bento -->
+  <section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter">
+      <div class="glass-card p-stack-lg rounded-xl flex flex-col gap-stack-md">
+        <div class="w-12 h-12 bg-secondary/20 rounded-lg flex items-center justify-center text-secondary">
+          <span class="material-symbols-outlined text-3xl">verified</span>
+        </div>
+        <h3 class="font-title-md text-title-md text-secondary">Service Fiable</h3>
+        <p class="text-on-surface-variant">La ponctualité et le respect de vos espaces sont au cœur de notre engagement quotidien.</p>
+      </div>
+      <div class="glass-card p-stack-lg rounded-xl flex flex-col gap-stack-md border-secondary/40 relative">
+        <div class="absolute -top-3 -right-3 bg-secondary text-on-secondary px-3 py-1 text-xs font-bold rounded">OFFRE</div>
+        <div class="w-12 h-12 bg-secondary/20 rounded-lg flex items-center justify-center text-secondary">
+          <span class="material-symbols-outlined text-3xl">request_quote</span>
+        </div>
+        <h3 class="font-title-md text-title-md text-secondary">Estimation Gratuite</h3>
+        <p class="text-on-surface-variant">Recevez un devis précis et sans frais pour vos travaux d'entretien intérieur et extérieur.</p>
+      </div>
+      <div class="glass-card p-stack-lg rounded-xl flex flex-col gap-stack-md">
+        <div class="w-12 h-12 bg-secondary/20 rounded-lg flex items-center justify-center text-secondary">
+          <span class="material-symbols-outlined text-3xl">workspace_premium</span>
+        </div>
+        <h3 class="font-title-md text-title-md text-secondary">Professionnel</h3>
+        <p class="text-on-surface-variant">Une expertise reconnue et des techniques de pointe pour un résultat durable sans traces.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="py-stack-xl bg-surface-container-low" id="services">
+    <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+      <div class="flex flex-col items-center mb-stack-xl text-center">
+        <h2 class="font-headline-lg text-headline-lg mb-stack-sm">Nos Services Spécialisés</h2>
+        <div class="h-1 w-24 bg-secondary"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-xl">
+        <!-- Résidentiel -->
+        <div class="group relative overflow-hidden rounded-full-xl border border-secondary/20 bg-surface-container-high transition-all hover:border-secondary/50">
+          <div class="h-64 overflow-hidden">
+            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ8LgAa1w_Ybyv0yTQ8N4bpVYhD1Msl_vc1pRLJtlLbq2zpQUVyZvr7TyYHYYUy-xINhn0KJ3p0PFGGbonAlUnjyCXNqpyuqc2yKjYN-HSvTOJ1AnGma5oIY4_EQlgERfPO7x1y5_bCfyM9Z4dMcyIoyug9zqMy-BDhaxo96WCyV87qyrWFPcBRNu0racVGkwerl5hYZTSui6yvhJ3SIYIXLPVfS16wap4aBzI8mjkveXyrCNffJcMYLrB8UgoD80crpawGerrpVA" alt="Résidentiel"/>
+          </div>
+          <div class="p-stack-lg">
+            <div class="flex justify-between items-start mb-stack-md">
+              <h3 class="font-headline-lg text-headline-lg text-secondary">Résidentiel</h3>
+              <span class="material-symbols-outlined text-secondary text-4xl">home</span>
+            </div>
+            <ul class="space-y-stack-sm text-on-surface-variant">
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span>Lavage de vitres (intérieur &amp; extérieur)</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span>Nettoyage de moustiquaires et cadres</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span>Entretien de balustrades en verre</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Commercial -->
+        <div class="group relative overflow-hidden rounded-full-xl border border-secondary/20 bg-surface-container-high transition-all hover:border-secondary/50">
+          <div class="h-64 overflow-hidden">
+            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmRUfM9QQC3oBXle0vSZd6kFYLxyGSTnlFhjK3tLM40D1ApyRc5I2Floz5LOhJ7SHniq9Z3Mv0lwDz7EX6jOWBMroVabAVSWTpeBYMvi91JoMZ3D7cDsTOtlnN_ynMnAX77XJ48_j5P67NIl5inTx0UmRQDAvCjpApGDcxLEL7EZ1t9qixYRgPV3d3ffPlJS6wlbe2RoqcvAOGTNC47KVjJ92YHa558H3l0dm7aobG7ovmI3_LmkKBobELHlZEWIg17TJ0Yo9DXX4" alt="Commercial"/>
+          </div>
+          <div class="p-stack-lg">
+            <div class="flex justify-between items-start mb-stack-md">
+              <h3 class="font-headline-lg text-headline-lg text-secondary">Commercial</h3>
+              <span class="material-symbols-outlined text-secondary text-4xl">business</span>
+            </div>
+            <ul class="space-y-stack-sm text-on-surface-variant">
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span>Vitrines de commerces et restaurants</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span>Bureaux et immeubles corporatifs</li>
+              <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary scale-75">check_circle</span>Contrats d'entretien régulier</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section class="py-stack-xl px-margin-mobile md:px-margin-desktop" id="contact">
+    <div class="max-w-4xl mx-auto glass-card rounded-full p-6 sm:p-stack-xl text-center border-2 border-secondary/20 glow-effect">
+      <h2 class="font-headline-lg text-headline-lg text-on-surface mb-stack-md">Prêt pour une transparence totale?</h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg">
+        Contactez-nous aujourd'hui pour obtenir votre soumission gratuite et découvrez pourquoi nous sommes le choix numéro 1 pour l'entretien de vos vitres.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-6 sm:gap-stack-lg">
+        <div class="flex flex-col items-center">
+          <span class="text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Téléphone</span>
+          <a class="font-headline-lg text-headline-lg text-secondary hover:underline transition-all" href="tel:4385194811">438-519-4811</a>
+        </div>
+        <div class="hidden sm:block w-px h-16 bg-secondary/20"></div>
+        <div class="flex flex-col items-center">
+          <span class="text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Courriel</span>
+          <a class="font-title-md text-title-md text-secondary hover:underline transition-all break-all" href="mailto:Rolavagevitres@hotmail.com">Rolavagevitres@hotmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+
 <!-- Footer -->
 <footer class="full-width py-stack-xl mt-stack-xl border-t border-secondary/10 bg-surface-container-high">
-<div class="flex flex-col md:flex-row justify-between items-start md:items-center px-margin-desktop max-w-7xl mx-auto gap-stack-md">
-<div class="flex flex-col gap-stack-xs">
-<div class="font-title-md text-title-md font-bold text-secondary">R.O Lavage de Vitres</div>
-<div class="text-on-surface-variant font-body-md text-body-md">Reliable &amp; Professional Service</div>
-</div>
-<div class="flex flex-wrap gap-stack-md">
-<a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="tel:4385194811">438-519-4811</a>
-<a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="mailto:Rolavagevitres@hotmail.com">Rolavagevitres@hotmail.com</a>
-<a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#services">Services</a>
-<a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#">Confidentialité</a>
-</div>
-<div class="text-on-surface-variant font-body-md text-body-md opacity-60">
-                © 2024 R.O Lavage de Vitres et Entretien. Tous droits réservés.
-            </div>
-</div>
+  <div class="flex flex-col md:flex-row justify-between items-start md:items-center px-4 sm:px-8 md:px-margin-desktop max-w-7xl mx-auto gap-stack-md">
+    <div class="flex flex-col gap-stack-xs">
+      <div class="font-title-md text-title-md font-bold text-secondary">R.O Lavage de Vitres</div>
+      <div class="text-on-surface-variant font-body-md text-body-md">Reliable &amp; Professional Service</div>
+    </div>
+    <div class="flex flex-wrap gap-stack-md">
+      <a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="tel:4385194811">438-519-4811</a>
+      <a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100 break-all" href="mailto:Rolavagevitres@hotmail.com">Rolavagevitres@hotmail.com</a>
+      <a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#services">Services</a>
+      <a class="text-on-surface-variant hover:text-secondary underline decoration-secondary/30 transition-all opacity-80 hover:opacity-100" href="#">Confidentialité</a>
+    </div>
+    <div class="text-on-surface-variant font-body-md text-body-md opacity-60 text-sm">
+      © 2024 R.O Lavage de Vitres et Entretien. Tous droits réservés.
+    </div>
+  </div>
 </footer>
-<script>
-        // Micro-interaction: Header background change on scroll
-        window.addEventListener('scroll', () => {
-            const header = document.querySelector('header');
-            if (window.scrollY > 20) {
-                header.classList.add('shadow-xl', 'border-secondary/30');
-                header.classList.remove('border-secondary/20');
-            } else {
-                header.classList.remove('shadow-xl', 'border-secondary/30');
-                header.classList.add('border-secondary/20');
-            }
-        });
 
-        // Smooth scroll for anchors
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-    </script>
-</body></html>
+<script>
+  // Header scroll effect
+  window.addEventListener('scroll', () => {
+    const header = document.querySelector('header');
+    if (window.scrollY > 20) {
+      header.classList.add('shadow-xl', 'border-secondary/30');
+      header.classList.remove('border-secondary/20');
+    } else {
+      header.classList.remove('shadow-xl', 'border-secondary/30');
+      header.classList.add('border-secondary/20');
+    }
+  });
+
+  // Smooth scroll for anchors
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        // Close mobile menu if open
+        mobileMenu.classList.remove('open');
+        hamburgerIcon.classList.remove('open');
+        hamburgerIcon.textContent = 'menu';
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Hamburger toggle
+  const hamburgerBtn = document.getElementById('hamburger-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const hamburgerIcon = document.getElementById('hamburger-icon');
+
+  hamburgerBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    hamburgerIcon.classList.toggle('open', isOpen);
+    hamburgerIcon.textContent = isOpen ? 'close' : 'menu';
+    hamburgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+</script>
+</body>
+</html>
